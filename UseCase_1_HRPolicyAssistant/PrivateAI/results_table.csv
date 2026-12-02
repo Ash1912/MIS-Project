@@ -1,0 +1,7 @@
+﻿Category,Question,Answer from assistant,Source document,Matches document?,k used
+HR,How many casual leaves are allowed?,"According to the Casual Leave (CL) Policy, every employee is entitled to 12 casual leaves per calendar year.",Leave_Policy.pdf (p.1); Leave_Policy.pdf (p.2),Yes,3
+HR,What is maternity leave policy?,"According to company policy, maternity leave is 26 weeks paid, and it is applicable for female employees.",Leave_Policy.pdf (p.1); Leave_Policy.pdf (p.2),Yes,3
+HR,What is notice period?,"The notice period is 60 days, which begins on the formal receipt of written resignation by HR.",HR_Policy.pdf (p.1); Leave_Policy.pdf (p.1),Yes,3
+Finance,What is travel reimbursement policy?,"The travel reimbursement policy states that travel reimbursement claims accompanied by original itemized receipts must be submitted to the Finance Department, and all valid travel reimbursements are processed within 15 business days upon submission.",HR_Policy.pdf (p.1); HR_Policy.pdf (p.2),Yes,3
+Finance,What is per-diem allowance?,"Per-diem allowance is a daily allowance to cover personal meals, local transit, and incidental expenses.",HR_Policy.pdf (p.2); Leave_Policy.pdf (p.1); Training_Policy.pdf (p.2),Yes,3
+Training,How many training hours are mandatory?,"According to the company policy, every employee must complete a minimum of 40 mandatory training hours per calendar year.",Training_Policy.pdf (p.1); Training_Policy.pdf (p.2); HR_Policy.pdf (p.2),Yes,3
