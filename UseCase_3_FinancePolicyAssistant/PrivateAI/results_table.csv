@@ -1,0 +1,8 @@
+﻿Category,Question,Answer from assistant,Source PDF,Correct? (Yes/No)
+Reimbursement,What is the deadline for submitting expense claims?,"According to the company finance policy documents, claims must be submitted within 30 days of the expense date to be eligible for standard financial processing.",Expense_Reimbursement_Policy.pdf,Yes
+Travel,What is the per-diem allowance for domestic travel?,"The per-diem allowance for domestic travel in metro cities is ₹ 1,500 per day, and for other cities, it is ₹ 1,000 per day.",Travel_and_Per-Diem_Policy.pdf,Yes
+Travel,What is the hotel limit per night?,"The hotel limit per night for managers is ₹ 6,000 and for others is ₹ 4,000.",Travel_and_Per-Diem_Policy.pdf,Yes
+Procurement,"How many quotations are needed for a purchase of 50,000 rupees?",Not found in company documents.,"Procurement_and_Purchase_Policy.pdf, Travel_and_Per-Diem_Policy.pdf",Yes
+Approval,Who approves expenses above 25 lakh?,The Board of Directors approves expenses above 25 lakh.,"Budget_and_Approval_Authority.pdf, Expense_Reimbursement_Policy.pdf, Travel_and_Per-Diem_Policy.pdf",Yes
+Payment,Within how many days are vendor invoices paid?,Vendor invoices are paid within 45 days of receipt by the Accounts Payable division.,"Payroll_and_Invoice_Payment_Policy.pdf, Procurement_and_Purchase_Policy.pdf",Yes
+Payroll,When is salary credited?,Salary is credited on the last working day of each month.,Payroll_and_Invoice_Payment_Policy.pdf,Yes
