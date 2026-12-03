@@ -1,0 +1,11 @@
+﻿Category,Question,Answer from assistant,Source PDF,Correct? (Yes/No)
+Termination,What is the termination notice period in the service agreement?,"Clause 3.2 states: ""Either party may end the agreement with 60 days' written notice served via registered post or official email.""","Service_Agreement.pdf, Termination_and_Dispute_Resolution.pdf",Yes
+Liability,What is the limit of liability of the service provider?,"According to Clause 3.1 of the contract, the limit of financial liability of the service provider is capped at the total fees paid in the preceding 12 months.","Non-Disclosure_Agreement.pdf, Service_Agreement.pdf",Yes
+Confidentiality,How long does the confidentiality obligation last?,"According to Clause 2.1 of the contract, the confidentiality obligation lasts for 3 years after the agreement ends.",Non-Disclosure_Agreement.pdf,Yes
+Employment,What is the non-compete period?,"According to Clause 2.1, the non-compete restriction lasts for 12 months after leaving the company.","Employment_Contract_Template.pdf, Service_Agreement.pdf",Yes
+Vendor,What is the penalty for late delivery?,"According to Clause 1.2, the penalty for late delivery is 0.5% per day, up to a maximum of 10% of the total purchase order value.","Termination_and_Dispute_Resolution.pdf, Vendor_Supply_Agreement.pdf",Yes
+Disputes,How are disputes resolved and which law governs?,"According to the contract documents:
+
+* Disputes are resolved by arbitration (Clause 2.1).
+* The governing law of this contract is the law of India (Clause 2.2).","Non-Disclosure_Agreement.pdf, Termination_and_Dispute_Resolution.pdf",Yes
+Breach,How many days are given to cure a material breach?,"According to Clause 1.1, a material breach can be cured within 30 days of receiving written notice.","Non-Disclosure_Agreement.pdf, Termination_and_Dispute_Resolution.pdf, Vendor_Supply_Agreement.pdf",Yes
