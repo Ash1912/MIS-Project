@@ -1,0 +1,8 @@
+﻿Category,Question,Answer from assistant,Source PDF,Correct? (Yes/No)
+OPD,What are the OPD timings?,"The Outpatient Department (OPD) operating hours are from Monday to Saturday, 9:00 AM to 5:00 PM, with Sunday OPD services remaining closed, except for emergency medical cases and urgent casualty admissions.","Departments_and_Doctors.pdf, OPD_and_Appointment_Guide.pdf",Yes
+OPD,What is the consultation fee for a specialist?,"The consultation fee for a specialist doctor is $1,000.",OPD_and_Appointment_Guide.pdf,Yes
+Admission,What is the admission deposit for a private room?,"The admission deposit for a private room at CarePlus Hospital is $25,000.","Admission_and_Billing_Policy.pdf, Visitor_and_Emergency_Policy.pdf",Yes
+Insurance,Is cashless insurance facility available?,"Yes, CarePlus Hospital maintains a cashless facility for all major insurance companies and TPAs empanelled with the hospital.",Insurance_and_Cashless_Policy.pdf,Yes
+Insurance,How long does pre-authorization take?,"According to our hospital documents, pre-authorization takes 2 to 4 hours, depending on the response speed of the respective insurance provider.","Admission_and_Billing_Policy.pdf, Insurance_and_Cashless_Policy.pdf",Yes
+Visitors,What are the visiting hours?,The visiting hours at CarePlus Hospital are from 5 pm to 7 pm daily across all general wards and private rooms.,"OPD_and_Appointment_Guide.pdf, Visitor_and_Emergency_Policy.pdf",Yes
+Emergency,Is emergency service available at night?,"Yes, emergency services are available 24 hours a day. The hospital operates 24/7 Emergency & Ambulance Services, and the ambulance number is 108.","OPD_and_Appointment_Guide.pdf, Visitor_and_Emergency_Policy.pdf",Yes
