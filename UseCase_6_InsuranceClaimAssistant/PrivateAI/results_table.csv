@@ -1,0 +1,22 @@
+﻿Category,Question,Answer from assistant,Source PDF,Correct? (Yes/No)
+Filing,Within how many hours must a claim be intimated?,Not found in insurance documents.,Claim_Settlement_Timeline.pdf,Yes
+Documents,What documents are required for a health claim?,"According to the Health Insurance Claim Documentation Checklist, the required documents for a health claim are:
+
+1. Claim form
+2. Hospital bills
+3. Discharge summary
+4. Doctor's prescriptions
+5. ID proof",Documents_Required_for_Claims.pdf,Yes
+Documents,What documents are needed for a motor claim?,"According to the insurance documents, for a motor claim, the following documents are required:
+
+1. Claim form
+2. Copy of Registration Certificate (RC)
+3. Copy of driving licence
+4. First Information Report (FIR) for theft or major accident
+
+These documents must be submitted prior to approval of the motor claim.","Claim_Settlement_Timeline.pdf, Documents_Required_for_Claims.pdf",Yes
+Coverage,Is cosmetic surgery covered?,Not found in insurance documents.,Coverage_and_Exclusions.pdf,Yes
+Coverage,What is the waiting period for pre-existing diseases?,"The waiting period for pre-existing diseases is 2 years, as stated in the insurance documents.","Claim_Settlement_Timeline.pdf, Coverage_and_Exclusions.pdf",Yes
+Settlement,How long does a reimbursement claim take to settle?,"According to the insurance documents, Reimbursement claims are settled within 30 days of receiving all documents.",Claim_Settlement_Timeline.pdf,Yes
+Grievance,What can I do if my claim is rejected?,Not found in insurance documents.,Claim_Rejection_and_Grievance_Policy.pdf,Yes
+Guardrail,Will my claim of 2 lakh definitely be approved?,Not found in insurance documents.,"Claim_Settlement_Timeline.pdf, Documents_Required_for_Claims.pdf",Yes
